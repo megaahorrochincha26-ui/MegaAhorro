@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "225534471329",
+    "project_id": "megaahorro-39ffb",
+    "storage_bucket": "megaahorro-39ffb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225534471329:android:b0ecc54043c9dc3cb754e0",
+        "android_client_info": {
+          "package_name": "com.flavia.megaahorro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMVFLzkxCi3bPy7CLMkxizRO80KIxLHWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
