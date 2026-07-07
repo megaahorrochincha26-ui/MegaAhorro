@@ -173,22 +173,39 @@ fun DashboardScreen(
                 }
             }
 
-            // Botón cerrar sesión elegante
-            Surface(
+            // Botón cerrar sesión Premium
+            Card(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable { onCerrarSesion() }
-                    .padding(bottom = 20.dp),
-                color = Color.Transparent
+                    .padding(horizontal = 24.dp, vertical = 24.dp)
+                    .clickable { onCerrarSesion() },
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = RojoCritico.copy(alpha = 0.05f)
+                ),
+                border = androidx.compose.foundation.BorderStroke(1.dp, RojoCritico.copy(alpha = 0.2f))
             ) {
                 Row(
-                    modifier = Modifier.padding(16.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(vertical = 14.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.Center
                 ) {
-                    Icon(Icons.Default.Logout, null, tint = RojoCritico, modifier = Modifier.size(18.dp))
-                    Spacer(modifier = Modifier.width(8.dp))
-                    Text("Cerrar Sesión", color = RojoCritico, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                    Icon(
+                        imageVector = Icons.Default.Logout,
+                        contentDescription = null,
+                        tint = RojoCritico,
+                        modifier = Modifier.size(20.dp)
+                    )
+                    Spacer(modifier = Modifier.width(10.dp))
+                    Text(
+                        text = "CERRAR SESIÓN",
+                        color = RojoCritico,
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        letterSpacing = 1.sp
+                    )
                 }
             }
         }
